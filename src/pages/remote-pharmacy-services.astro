@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Remote Pharmacy Services | Rockside Health">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Remote Pharmacy Services</h1>
+      <p>Seamless, around-the-clock support tailored to your organization.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-grid">
+      <div>
+        <p class="lead">
+          Rockside Health provides remote pharmacy services designed to fit your organization's
+          unique approach, size, team, and goals. Our experienced clinical pharmacists serve as
+          an extension of your onsite team. Expand your pharmacy team seamlessly with expert
+          support tailored to your needs.
+        </p>
+        <p class="lead">
+          We provide support for your pharmacy around the clock with scheduled or on-demand
+          medication order entry and verification giving you the flexibility you need, right
+          when you need it.
+        </p>
+        <ul class="check-list">
+          <li>Peak hours, callouts, leaves of absence</li>
+          <li>Weather events and emergency preparedness</li>
+          <li>Days, nights and weekends</li>
+        </ul>
+      </div>
+      <div>
+        <img src="/images/remote.jpg" alt="Remote pharmacy services" class="rounded-img" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">BENEFITS</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">Reduce labor cost</div>
+        <div class="benefit-card">Increase quality of patient care</div>
+        <div class="benefit-card">Decrease medication errors</div>
+        <div class="benefit-card">Realize operational efficiency</div>
+        <div class="benefit-card">Advance more clinical initiatives</div>
+      </div>
+      <div class="cta-center">
+        <a href="/contact" class="btn btn-primary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+    color: var(--white);
+    padding: 4rem 0;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 0.75rem; }
+  .page-hero p { font-size: 1.15rem; opacity: 0.92; max-width: 640px; margin: 0 auto; }
+  .section { padding: 4.5rem 0; }
+  .bg-alt { background: var(--bg-light); }
+  .split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .lead { color: var(--text-muted); margin-bottom: 1.25rem; font-size: 1.05rem; }
+  .check-list {
+    list-style: none;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  .check-list li::before {
+    content: "✓ ";
+    color: var(--brand-green);
+    font-weight: bold;
+  }
+  .rounded-img { border-radius: 10px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); }
+  .section-title { text-align: center; color: var(--brand-blue); font-size: 2rem; margin-bottom: 2.25rem; }
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+  .benefit-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--brand-green);
+    border-radius: 8px;
+    padding: 1.5rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  }
+  .cta-center { text-align: center; }
+  @media (max-width: 820px) {
+    .split-grid { grid-template-columns: 1fr; }
+  }
+</style>

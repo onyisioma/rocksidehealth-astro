@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Who We Serve | Rockside Health">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Who We Serve</h1>
+      <p>
+        CUSTOMIZED SOLUTIONS FOR YOUR SPECIFIC NEEDS — Where technology meets expertise,
+        our tailored solutions provide value while reducing costs.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container serve-grid">
+      <div class="serve-card">
+        <img src="/images/pharmacist-patient.jpg" alt="Community Pharmacies" />
+        <div class="serve-body">
+          <h3>COMMUNITY PHARMACIES</h3>
+          <p>Pharmacy optimization leads to more effective care.</p>
+          <a href="/contact" class="btn btn-primary">LEARN MORE</a>
+        </div>
+      </div>
+
+      <div class="serve-card">
+        <img src="/images/team-meeting.jpg" alt="Hospitals" />
+        <div class="serve-body">
+          <h3>HOSPITALS</h3>
+          <p>Cost savings with superior results.</p>
+          <a href="/contact" class="btn btn-primary">LEARN MORE</a>
+        </div>
+      </div>
+
+      <div class="serve-card">
+        <img src="/images/remote.jpg" alt="Specialized Facilities" />
+        <div class="serve-body">
+          <h3>SPECIALIZED FACILITIES</h3>
+          <p>Solutions for long-term care and behavioral health settings.</p>
+          <a href="/contact" class="btn btn-primary">LEARN MORE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+    color: var(--white);
+    padding: 4rem 0;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 0.75rem; }
+  .page-hero p { font-size: 1.1rem; opacity: 0.92; max-width: 720px; margin: 0 auto; }
+  .section { padding: 4.5rem 0; }
+  .serve-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 2rem;
+  }
+  .serve-card {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+  }
+  .serve-card img { width: 100%; height: 220px; object-fit: cover; }
+  .serve-body { padding: 1.75rem; display: flex; flex-direction: column; flex: 1; }
+  .serve-body h3 { color: var(--brand-blue); margin-bottom: 0.5rem; font-size: 1.2rem; }
+  .serve-body p { color: var(--text-muted); margin-bottom: 1.5rem; flex: 1; }
+</style>

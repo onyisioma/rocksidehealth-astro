@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Careers | Rockside Health">
+  <section class="page-hero">
+    <div class="container">
+      <h1>Careers</h1>
+      <p>What drives YOU? Improving Healthcare? Career Growth? Making a difference?</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container careers-box">
+      <h2>Good news! You can have it all at Rockside Health.</h2>
+      <p>
+        We pride ourselves on fostering a company culture where team members have the opportunity
+        to develop personally and advance professionally in a team-focused environment.
+      </p>
+
+      <div class="cta-panel">
+        <h3>Join our team</h3>
+        <p>Send an email with your resume to:</p>
+        <a href="mailto:careers@rocksidehealth.ca" class="btn btn-primary">
+          careers@rocksidehealth.ca
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+    color: var(--white);
+    padding: 4rem 0;
+    text-align: center;
+  }
+  .page-hero h1 { font-size: 2.5rem; margin-bottom: 0.75rem; }
+  .page-hero p { font-size: 1.15rem; opacity: 0.92; max-width: 640px; margin: 0 auto; }
+  .section { padding: 4.5rem 0; }
+  .careers-box { max-width: 720px; text-align: center; }
+  .careers-box h2 { color: var(--brand-blue); font-size: 2rem; margin-bottom: 1rem; }
+  .careers-box p { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2.5rem; }
+  .cta-panel {
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 2.5rem;
+  }
+  .cta-panel h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .cta-panel p { margin-bottom: 1.5rem; }
+</style>
