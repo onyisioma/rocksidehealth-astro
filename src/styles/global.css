@@ -1,1 +1,21 @@
-:root { --brand-blue: #239ec6; --brand-blue-dark: #1a7c9c; --brand-green: #66b02f; --text-dark: #111827; --text-muted: #4b5563; --bg-light: #f4f7f9; --border-color: #e5e7eb; --white: #ffffff; } * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: system-ui, sans-serif; color: var(--text-dark); line-height: 1.6; background: var(--white); } a { color: inherit; text-decoration: none; } img { max-width: 100%; display: block; } .container { max-width: 1140px; margin: 0 auto; padding: 0 1.5rem; } .btn { display: inline-block; padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: 600; } .btn-primary { background: var(--brand-green); color: var(--white); } .btn-secondary { background: var(--brand-blue); color: var(--white); }
+:root {
+  --brand-blue: #1285ad;
+  --brand-green: #58a934;
+  --brand-gradient: linear-gradient(90deg, #1285ad 0%, #2a9d8f 50%, #58a934 100%);
+  --text-dark: #1f2937;
+  --text-muted: #4b5563;
+  --bg-light: #f4f7f9;
+  --border-color: #e2e8f0;
+  --white: #ffffff;
+}
+/* Original Rockside Health overrides */
+.btn-primary {
+  background: var(--brand-green);
+  color: var(--white);
+  border-radius: 999px;
+}
+
+.page-banner {
+  background: var(--brand-gradient);
+  color: var(--white);
+}
