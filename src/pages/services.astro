@@ -13,33 +13,39 @@ import Layout from '../layouts/Layout.astro';
   <section class="section">
     <div class="container cards-grid">
       <div class="card">
-        <img src="/icon-pharmacy.svg" alt="Remote Pharmacy Services" class="card-icon" />
-        <h3>Remote Pharmacy Services</h3>
-        <p>
-          We provide remote pharmacy services tailored to your organization's approach, size,
-          existing team, and goals. Because no two facilities are alike.
-        </p>
-        <a href="/remote-pharmacy-services" class="card-link">LEARN MORE &rsaquo;</a>
+        <img src="/remote.jpg" alt="Remote Pharmacy Services" class="card-img" />
+        <div class="card-body">
+          <h3>Remote Pharmacy Services</h3>
+          <p>
+            We provide remote pharmacy services tailored to your organization's approach, size,
+            existing team, and goals. Because no two facilities are alike.
+          </p>
+          <a href="/remote-pharmacy-services" class="card-link">LEARN MORE &rsaquo;</a>
+        </div>
       </div>
 
       <div class="card">
-        <img src="/icon-clinic.svg" alt="Clinical Services" class="card-icon" />
-        <h3>Clinical Services</h3>
-        <p>
-          Our solutions optimize the impact of the pharmacist as part of the patient care team,
-          advancing clinical programs and improving patient outcomes.
-        </p>
-        <a href="/clinical-services" class="card-link">LEARN MORE &rsaquo;</a>
+        <img src="/pharmacist-patient.jpg" alt="Clinical Services" class="card-img" />
+        <div class="card-body">
+          <h3>Clinical Services</h3>
+          <p>
+            Our solutions optimize the impact of the pharmacist as part of the patient care team,
+            advancing clinical programs and improving patient outcomes.
+          </p>
+          <a href="/clinical-services" class="card-link">LEARN MORE &rsaquo;</a>
+        </div>
       </div>
 
       <div class="card">
-        <img src="/icon-heart-hand.svg" alt="Pharmacy Management" class="card-icon" />
-        <h3>Pharmacy Management</h3>
-        <p>
-          Our comprehensive pharmacy management service allows pharmacists to focus on providing
-          high-quality patient care.
-        </p>
-        <a href="/pharmacy-management" class="card-link">LEARN MORE &rsaquo;</a>
+        <img src="/team-meeting.jpg" alt="Pharmacy Management" class="card-img" />
+        <div class="card-body">
+          <h3>Pharmacy Management</h3>
+          <p>
+            Our comprehensive pharmacy management service allows pharmacists to focus on providing
+            high-quality patient care.
+          </p>
+          <a href="/pharmacy-management" class="card-link">LEARN MORE &rsaquo;</a>
+        </div>
       </div>
     </div>
   </section>
@@ -47,7 +53,7 @@ import Layout from '../layouts/Layout.astro';
 
 <style>
   .page-hero {
-    background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+    background: var(--brand-gradient);
     color: var(--white);
     padding: 4rem 0;
     text-align: center;
@@ -64,14 +70,25 @@ import Layout from '../layouts/Layout.astro';
     background: var(--white);
     border: 1px solid var(--border-color);
     border-radius: 10px;
-    padding: 2rem;
+    overflow: hidden;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
     display: flex;
     flex-direction: column;
   }
-  .card-icon { width: 52px; height: 52px; margin-bottom: 1.25rem; }
+  .card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .card-body {
+    padding: 1.75rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
   .card h3 { margin-bottom: 0.75rem; font-size: 1.3rem; }
   .card p { color: var(--text-muted); margin-bottom: 1.5rem; flex: 1; }
   .card-link { color: var(--brand-blue); font-weight: 700; font-size: 0.95rem; }
-  .card-link:hover { color: var(--brand-blue-dark); }
+  .card-link:hover { color: var(--brand-green); }
 </style>
