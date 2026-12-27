@@ -25,7 +25,7 @@ import Layout from '../layouts/Layout.astro';
         </p>
       </div>
       <div>
-        <img src="/team-meeting.jpg" alt="Rockside Health Team" class="rounded-img" />
+        <img src="/team-meeting.png" alt="Rockside Health Team" class="rounded-img" />
       </div>
     </div>
   </section>
@@ -99,7 +99,13 @@ import Layout from '../layouts/Layout.astro';
   }
   .split-grid h2 { color: var(--brand-blue); margin-bottom: 0.5rem; font-size: 1.75rem; }
   .lead { color: var(--text-muted); margin-bottom: 2rem; font-size: 1.05rem; }
-  .rounded-img { border-radius: 10px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); }
+  .rounded-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  }
   .section-title { text-align: center; color: var(--brand-blue); font-size: 2rem; margin-bottom: 2.5rem; }
   .values-grid {
     display: grid;
